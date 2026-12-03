@@ -5,7 +5,7 @@ example the manual uses. Edit here, then run tools/build.py.
 
 Articles are written for specific labs:
 - 2 and 4 are dense on purpose, for the plain-language automator (Lab 4).
-- 1, 5 and 10 carry dates, times, places and costs, for tone (Lab 3a) and SEO (Lab 9).
+- 1, 5 and 10 carry dates, times, places and costs, for tone (Lab 3a) and SEO (Lab 7).
 - 6 and 7 overlap, so the taxonomy steward finds near-duplicate topics (Lab 5).
 - 5 names a staff contact with an email and phone number, for the PII guardrail (Lab 2).
 - 9 is full of numbers, for "keep every fact" checks.
@@ -149,7 +149,7 @@ ARTICLES = [
     },
 ]
 
-# 15 images, 3 of each type in Lab 9B's tally table.
+# 15 images, 3 of each type in Lab 7B's tally table.
 # kind: drawn = made by tools/draw_images.py. photo = supplied by the instructor (see README).
 IMAGES = [
     # Photos of people
