@@ -1,5 +1,5 @@
 name: 'DrupalHelps AI course starter'
-description: 'Sample content for "A Hands-On Introduction to Drupal AI": an Article content type, a Topics vocabulary, 10 articles, 15 images in the media library, and 2 test editor accounts.'
+description: 'Everything the labs in "A Hands-On Introduction to Drupal AI" start from: an Article content type, a Topics vocabulary, 10 articles, 15 images in the media library, 2 test editor accounts, the Editorial workflow, and the PII and prompt safety guardrail sets (created, not yet attached).'
 type: 'Site'
 recipes:
   - core/recipes/article_content_type
@@ -7,6 +7,14 @@ recipes:
   - core/recipes/basic_html_format_editor
   - core/recipes/content_editor_role
   - core/recipes/tags_taxonomy
+  # Lab 4 applies this workflow to Article. Standard Drupal 11 doesn't ship one.
+  - core/recipes/editorial_workflow
+  # The 2 guardrail recipes from the AI module's initiative. Composer puts them in
+  # the project's recipes/ folder; this path is relative to the web root.
+  # They only create guardrails and sets. Nothing applies to requests until
+  # Lab 2a attaches the sets globally. Prompt safety needs a default chat model.
+  - ../recipes/ai_recipe_guardrails_pii
+  - ../recipes/ai_recipe_guardrails_prompt_safety
 install:
   - file
   - image
