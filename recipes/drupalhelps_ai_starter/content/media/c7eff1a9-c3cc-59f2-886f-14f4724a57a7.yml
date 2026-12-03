@@ -1,0 +1,25 @@
+_meta:
+  version: '1.0'
+  entity_type: media
+  uuid: c7eff1a9-c3cc-59f2-886f-14f4724a57a7
+  bundle: image
+  default_langcode: en
+  depends:
+    04f0554d-8f33-5d50-ad86-50c051b14607: file
+default:
+  name:
+    -
+      value: 'Icon: Wi-Fi hotspot lending'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  field_media_image:
+    -
+      entity: 04f0554d-8f33-5d50-ad86-50c051b14607
+      alt: ''
+      title: ''
+      width: 512
+      height: 512

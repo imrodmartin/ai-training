@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 103ca9de-331f-54a4-8858-ce15d2000d27
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: 'map-branches.png'
+  uri:
+    -
+      value: 'public://map-branches.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 23345
+  status:
+    -
+      value: true

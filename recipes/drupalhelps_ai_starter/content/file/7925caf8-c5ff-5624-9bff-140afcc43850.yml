@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 7925caf8-c5ff-5624-9bff-140afcc43850
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: 'photo-reading-room.jpg'
+  uri:
+    -
+      value: 'public://photo-reading-room.jpg'
+  filemime:
+    -
+      value: image/jpeg
+  filesize:
+    -
+      value: 582165
+  status:
+    -
+      value: true

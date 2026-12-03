@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 8a4e3c28-905c-561e-8d1b-8f90d8b76c6d
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: 'decorative-leaf-border.png'
+  uri:
+    -
+      value: 'public://decorative-leaf-border.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 2030
+  status:
+    -
+      value: true

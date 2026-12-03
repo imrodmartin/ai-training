@@ -1,0 +1,25 @@
+_meta:
+  version: '1.0'
+  entity_type: media
+  uuid: 56f8e011-2a4b-5283-9bfb-0c696b6855de
+  bundle: image
+  default_langcode: en
+  depends:
+    61d45ef8-c056-58a8-a947-f0ed4a499e0f: file
+default:
+  name:
+    -
+      value: 'Riverside Public Library logo'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  field_media_image:
+    -
+      entity: 61d45ef8-c056-58a8-a947-f0ed4a499e0f
+      alt: ''
+      title: ''
+      width: 800
+      height: 300

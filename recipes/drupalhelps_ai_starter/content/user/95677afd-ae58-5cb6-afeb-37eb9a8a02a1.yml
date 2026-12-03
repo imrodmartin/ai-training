@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 95677afd-ae58-5cb6-afeb-37eb9a8a02a1
+  default_langcode: en
+default:
+  name:
+    -
+      value: 'test_editor'
+  mail:
+    -
+      value: 'test-editor@example.com'
+  init:
+    -
+      value: 'test-editor@example.com'
+  status:
+    -
+      value: true
+  timezone:
+    -
+      value: UTC
+  roles:
+    -
+      target_id: content_editor

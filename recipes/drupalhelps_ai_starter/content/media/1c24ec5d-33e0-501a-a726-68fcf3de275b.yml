@@ -1,0 +1,25 @@
+_meta:
+  version: '1.0'
+  entity_type: media
+  uuid: 1c24ec5d-33e0-501a-a726-68fcf3de275b
+  bundle: image
+  default_langcode: en
+  depends:
+    a0063f3e-6acb-5ce1-a2bf-2a75f08f2de9: file
+default:
+  name:
+    -
+      value: 'Chart: 2027 budget'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  field_media_image:
+    -
+      entity: a0063f3e-6acb-5ce1-a2bf-2a75f08f2de9
+      alt: ''
+      title: ''
+      width: 1000
+      height: 600

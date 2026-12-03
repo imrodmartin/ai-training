@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 76534573-4618-5e74-8092-16f0bbdbe475
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: 'photo-storytime.jpg'
+  uri:
+    -
+      value: 'public://photo-storytime.jpg'
+  filemime:
+    -
+      value: image/jpeg
+  filesize:
+    -
+      value: 532961
+  status:
+    -
+      value: true

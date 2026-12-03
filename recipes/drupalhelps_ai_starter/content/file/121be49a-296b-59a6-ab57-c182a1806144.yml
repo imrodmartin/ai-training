@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 121be49a-296b-59a6-ab57-c182a1806144
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: 'photo-main-branch.jpg'
+  uri:
+    -
+      value: 'public://photo-main-branch.jpg'
+  filemime:
+    -
+      value: image/jpeg
+  filesize:
+    -
+      value: 619650
+  status:
+    -
+      value: true

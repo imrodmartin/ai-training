@@ -1,0 +1,28 @@
+name: 'DrupalHelps AI course starter'
+description: 'Sample content for "A Hands-On Introduction to Drupal AI": an Article content type, a Topics vocabulary, 10 articles, 15 images in the media library, and 2 test editor accounts.'
+type: 'Site'
+recipes:
+  - core/recipes/article_content_type
+  - core/recipes/image_media_type
+  - core/recipes/basic_html_format_editor
+  - core/recipes/content_editor_role
+  - core/recipes/tags_taxonomy
+install:
+  - file
+  - image
+  - media
+  - media_library
+  - taxonomy
+config:
+  actions:
+    user.role.content_editor:
+      grantPermissions:
+        - 'access content overview'
+        - 'create article content'
+        - 'edit any article content'
+        - 'delete own article content'
+        - 'view own unpublished content'
+        - 'use text format basic_html'
+        - 'access media overview'
+        - 'create media'
+        - 'update any media'

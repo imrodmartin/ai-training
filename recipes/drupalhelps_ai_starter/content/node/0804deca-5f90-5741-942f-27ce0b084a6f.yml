@@ -1,0 +1,23 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0804deca-5f90-5741-942f-27ce0b084a6f
+  bundle: article
+  default_langcode: en
+default:
+  title:
+    -
+      value: 'Free tax help at the Main Branch, February to April'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  promote:
+    -
+      value: true
+  body:
+    -
+      value: '<p>Trained volunteers will prepare and file basic tax returns for free at the Main Branch from February 2 to April 14, 2027. The service is for households earning up to $67,000 a year.</p> <h2>When and where</h2> <ul> <li>Tuesdays, 4:00 to 8:00 p.m.</li> <li>Saturdays, 10:00 a.m. to 2:00 p.m.</li> <li>Community Room A, Main Branch, 200 River Street</li> </ul> <p>Appointments are required. Book online or call 555-0100. Walk-ins are only seen if there''s a cancellation.</p> <h2>What to bring</h2> <ul> <li>Photo ID for you and your spouse, if filing jointly</li> <li>Social Security cards or ITIN letters for everyone on the return</li> <li>All W-2, 1099, and 1098 forms</li> <li>Last year''s return, if you have it</li> <li>A blank check, if you want your refund deposited</li> </ul> <p>Volunteers can''t help with rental property, business returns with employees, or returns for other states.</p> <p>For questions about the program, contact Jordan Ellis, adult services coordinator, at jordan.ellis@example.org or 555-0142.</p>'
+      format: basic_html

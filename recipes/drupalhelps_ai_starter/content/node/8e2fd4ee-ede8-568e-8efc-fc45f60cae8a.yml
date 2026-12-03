@@ -1,0 +1,23 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8e2fd4ee-ede8-568e-8efc-fc45f60cae8a
+  bundle: article
+  default_langcode: en
+default:
+  title:
+    -
+      value: 'Meeting room reservation policy'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  promote:
+    -
+      value: true
+  body:
+    -
+      value: '<p>Meeting rooms at the Main, Eastside, and Northgate branches are made available to community groups for activities of an educational, cultural, civic, or recreational nature, on an equitable basis and without regard to the beliefs or affiliations of the individuals or groups requesting their use. The provision of a meeting room does not constitute an endorsement by Riverside Public Library of the views expressed by any group.</p> <p>Reservations may be submitted no earlier than sixty (60) days and no later than seven (7) days in advance of the requested date, via the online booking system or at the information desk. Each group is limited to a maximum of four (4) reservations per calendar month across all branches, inclusive of recurring bookings. Groups charging admission or soliciting sales are required to remit a fee of seventy-five dollars ($75.00) per session and a refundable damage deposit of one hundred dollars ($100.00), payable no fewer than five (5) business days prior to the reservation.</p> <p>Cancellations must be communicated a minimum of forty-eight (48) hours prior to the scheduled start time; failure to do so will result in forfeiture of the deposit and may result in suspension of booking privileges for a period not exceeding ninety (90) days. Rooms must be vacated, and furniture returned to its original configuration, by fifteen (15) minutes before closing. Community Room A accommodates forty (40) persons; Rooms B and C accommodate twelve (12) persons each.</p>'
+      format: basic_html

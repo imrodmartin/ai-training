@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: dd6ab137-8228-5e69-9a40-67d162862092
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: 'photo-volunteers-tree-planting.jpg'
+  uri:
+    -
+      value: 'public://photo-volunteers-tree-planting.jpg'
+  filemime:
+    -
+      value: image/jpeg
+  filesize:
+    -
+      value: 921693
+  status:
+    -
+      value: true

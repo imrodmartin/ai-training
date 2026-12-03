@@ -1,0 +1,23 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 632012e3-4955-552a-ba45-e0fb934de1da
+  bundle: article
+  default_langcode: en
+default:
+  title:
+    -
+      value: 'Homework help for students in grades 3 to 12'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  promote:
+    -
+      value: true
+  body:
+    -
+      value: '<p>Students can get free homework help from trained tutors at Riverside Public Library, in person or online.</p> <h2>In person</h2> <p>Homework Help Centers are open Monday to Thursday, 3:30 to 6:30 p.m., at the Eastside, Harbor, and Northgate branches while school is in session. No appointment needed. Tutors help with math, reading, writing, and science.</p> <h2>Online</h2> <p>Live online tutors are available every day from 2:00 to 11:00 p.m. in English and Spanish. Sign in from the library website with your library card. Students can also upload an essay and get written feedback within 24 hours.</p> <h2>Study rooms and test prep</h2> <p>Teens can book a study room for up to 2 hours a day. Free SAT and ACT practice tests run on the first Saturday of each month at the Main Branch at 9:00 a.m. Registration is required.</p> <p>Parents and teachers can ask a youth services librarian for reading lists by grade.</p>'
+      format: basic_html

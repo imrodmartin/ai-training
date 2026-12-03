@@ -1,0 +1,25 @@
+_meta:
+  version: '1.0'
+  entity_type: media
+  uuid: 1a2dcf01-6f8d-5e1d-b223-e040763e88d3
+  bundle: image
+  default_langcode: en
+  depends:
+    ddf4c5a6-6cb1-5c5a-8ad5-f6b5a24dba98: file
+default:
+  name:
+    -
+      value: 'Volunteer helping a resident'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  field_media_image:
+    -
+      entity: ddf4c5a6-6cb1-5c5a-8ad5-f6b5a24dba98
+      alt: ''
+      title: ''
+      width: 1600
+      height: 1094

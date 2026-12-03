@@ -1,0 +1,23 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4256a123-366b-5ad4-9787-893d322158ad
+  bundle: article
+  default_langcode: en
+default:
+  title:
+    -
+      value: 'Library card eligibility and renewal'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  promote:
+    -
+      value: true
+  body:
+    -
+      value: '<p>Pursuant to the Library Board''s Circulation Policy (revised March 2026), eligibility for a Riverside Public Library borrower''s card is extended to all individuals who are residents of, own real property within, or are employed on a full-time or part-time basis within the boundaries of the Riverside Library District, as well as to students enrolled in any accredited educational institution located within said district, subject to the provision of acceptable documentation as hereinafter described.</p> <p>Applicants must present, in person at any branch location, one (1) form of current government-issued photo identification together with one (1) document evidencing a current address within the district, said document having been issued no more than sixty (60) days prior to the date of application. Acceptable address documentation includes, but is not limited to, utility statements, lease agreements, property tax notices, and correspondence from a government agency. Applicants under the age of eighteen (18) years require the signature of a parent or legal guardian, who assumes responsibility for materials borrowed on the minor''s account.</p> <p>Borrower''s cards remain valid for a period of three (3) years from the date of issue, after which the cardholder is required to verify continued eligibility. Renewal may be effected online, provided that no outstanding replacement charges in excess of twenty-five dollars ($25.00) are associated with the account, or in person at any service desk. Non-residents who do not otherwise qualify may obtain a card upon payment of an annual fee of sixty dollars ($60.00), which is non-refundable.</p>'
+      format: basic_html

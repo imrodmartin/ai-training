@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 4e6e917b-9b22-57a3-9806-51f91b32f94d
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: 'screenshot-catalog-search.png'
+  uri:
+    -
+      value: 'public://screenshot-catalog-search.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 62471
+  status:
+    -
+      value: true

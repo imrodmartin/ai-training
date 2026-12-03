@@ -1,0 +1,25 @@
+_meta:
+  version: '1.0'
+  entity_type: media
+  uuid: 8a5af720-6060-5cef-92e5-91398ecfba51
+  bundle: image
+  default_langcode: en
+  depends:
+    121be49a-296b-59a6-ab57-c182a1806144: file
+default:
+  name:
+    -
+      value: 'Main Branch exterior'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  field_media_image:
+    -
+      entity: 121be49a-296b-59a6-ab57-c182a1806144
+      alt: ''
+      title: ''
+      width: 1600
+      height: 1200

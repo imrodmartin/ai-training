@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: ddf4c5a6-6cb1-5c5a-8ad5-f6b5a24dba98
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: 'photo-tax-help.jpg'
+  uri:
+    -
+      value: 'public://photo-tax-help.jpg'
+  filemime:
+    -
+      value: image/jpeg
+  filesize:
+    -
+      value: 429071
+  status:
+    -
+      value: true

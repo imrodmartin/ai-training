@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: a0063f3e-6acb-5ce1-a2bf-2a75f08f2de9
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: 'chart-budget-2027.png'
+  uri:
+    -
+      value: 'public://chart-budget-2027.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 42902
+  status:
+    -
+      value: true

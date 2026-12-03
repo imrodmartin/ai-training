@@ -1,0 +1,23 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e90e5296-73ef-5a55-b4c4-f1d4e2ea3582
+  bundle: article
+  default_langcode: en
+default:
+  title:
+    -
+      value: 'Borrow e-books and audiobooks with your library card'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  promote:
+    -
+      value: true
+  body:
+    -
+      value: '<p>Your Riverside Public Library card gives you free e-books and audiobooks on your phone, tablet, or computer. There are more than 18,000 titles, and no late fees, because loans return themselves.</p> <h2>Get started</h2> <ol> <li>Download the Riverside Reads app from your app store, or go to read.riverside-library.example.</li> <li>Sign in with your library card number and PIN.</li> <li>Search for a title and select Borrow.</li> </ol> <p>You can have 10 titles on loan and 5 holds at a time. Loans last 14 or 21 days, and you can choose which when you borrow. If nobody is waiting, you can renew 3 days before the due date.</p> <p>Prefer a Kindle? Most e-books can be sent to a Kindle from the app.</p> <p>Need help? Bring your device to Tech Help Drop-in, Mondays from 1:00 to 3:00 p.m. at any branch.</p>'
+      format: basic_html

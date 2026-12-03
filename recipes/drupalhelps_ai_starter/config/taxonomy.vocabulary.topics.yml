@@ -1,0 +1,8 @@
+langcode: en
+status: true
+dependencies: {  }
+name: Topics
+vid: topics
+description: 'Subjects for articles. Left empty on purpose: the taxonomy steward agent fills it in Lab 5.'
+weight: 0
+new_revision: false

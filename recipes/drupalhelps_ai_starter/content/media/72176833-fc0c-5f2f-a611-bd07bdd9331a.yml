@@ -1,0 +1,25 @@
+_meta:
+  version: '1.0'
+  entity_type: media
+  uuid: 72176833-fc0c-5f2f-a611-bd07bdd9331a
+  bundle: image
+  default_langcode: en
+  depends:
+    a4b08955-7397-5c93-9f45-e2a736453710: file
+default:
+  name:
+    -
+      value: 'Screenshot: room booking'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  field_media_image:
+    -
+      entity: a4b08955-7397-5c93-9f45-e2a736453710
+      alt: ''
+      title: ''
+      width: 1280
+      height: 800

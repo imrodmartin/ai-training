@@ -1,0 +1,25 @@
+_meta:
+  version: '1.0'
+  entity_type: media
+  uuid: a977bc5f-8f3e-51a6-a8f7-55fba3e23cc0
+  bundle: image
+  default_langcode: en
+  depends:
+    76534573-4618-5e74-8092-16f0bbdbe475: file
+default:
+  name:
+    -
+      value: 'Storytime with children'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  field_media_image:
+    -
+      entity: 76534573-4618-5e74-8092-16f0bbdbe475
+      alt: ''
+      title: ''
+      width: 1600
+      height: 1066

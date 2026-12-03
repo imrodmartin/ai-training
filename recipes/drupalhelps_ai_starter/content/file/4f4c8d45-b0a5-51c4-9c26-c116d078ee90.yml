@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 4f4c8d45-b0a5-51c4-9c26-c116d078ee90
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: 'chart-library-visits.png'
+  uri:
+    -
+      value: 'public://chart-library-visits.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 22622
+  status:
+    -
+      value: true

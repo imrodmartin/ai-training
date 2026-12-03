@@ -1,0 +1,25 @@
+_meta:
+  version: '1.0'
+  entity_type: media
+  uuid: 6e512aa9-d6d3-5ca1-8591-f212db2ca587
+  bundle: image
+  default_langcode: en
+  depends:
+    8a4e3c28-905c-561e-8d1b-8f90d8b76c6d: file
+default:
+  name:
+    -
+      value: 'Leaf border'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  field_media_image:
+    -
+      entity: 8a4e3c28-905c-561e-8d1b-8f90d8b76c6d
+      alt: ''
+      title: ''
+      width: 1200
+      height: 120

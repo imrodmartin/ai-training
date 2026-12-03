@@ -1,0 +1,25 @@
+_meta:
+  version: '1.0'
+  entity_type: media
+  uuid: 8c19098a-2137-57f8-959b-a7ad73e10a63
+  bundle: image
+  default_langcode: en
+  depends:
+    dd6ab137-8228-5e69-9a40-67d162862092: file
+default:
+  name:
+    -
+      value: 'Volunteers planting trees'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  field_media_image:
+    -
+      entity: dd6ab137-8228-5e69-9a40-67d162862092
+      alt: ''
+      title: ''
+      width: 1600
+      height: 1200

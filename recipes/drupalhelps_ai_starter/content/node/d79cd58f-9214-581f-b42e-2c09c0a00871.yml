@@ -1,0 +1,23 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d79cd58f-9214-581f-b42e-2c09c0a00871
+  bundle: article
+  default_langcode: en
+default:
+  title:
+    -
+      value: 'No more overdue fines starting January 1'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  promote:
+    -
+      value: true
+  body:
+    -
+      value: '<p>Starting January 1, 2027, Riverside Public Library will no longer charge fines for late returns. The Library Board voted 6 to 1 for the change on November 18.</p> <p>Fines brought in about $38,000 a year, less than 1% of the library''s budget. They also kept people away. About 4,200 cardholders had borrowing blocked because of fines of $10 or more, and 1 in 3 of them lived in the Harbor and Eastside neighborhoods.</p> <p>All existing overdue fines will be cleared on January 1. You don''t need to do anything.</p> <p>Please still return items on time so others can borrow them. Items more than 30 days overdue are marked lost, and you''ll be billed the replacement cost. The charge is removed when you return the item.</p> <p>Questions? Ask at any service desk or call 555-0100.</p>'
+      format: basic_html

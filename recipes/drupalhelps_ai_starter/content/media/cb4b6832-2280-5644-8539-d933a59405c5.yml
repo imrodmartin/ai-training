@@ -1,0 +1,25 @@
+_meta:
+  version: '1.0'
+  entity_type: media
+  uuid: cb4b6832-2280-5644-8539-d933a59405c5
+  bundle: image
+  default_langcode: en
+  depends:
+    4e6e917b-9b22-57a3-9806-51f91b32f94d: file
+default:
+  name:
+    -
+      value: 'Screenshot: catalog search'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  field_media_image:
+    -
+      entity: 4e6e917b-9b22-57a3-9806-51f91b32f94d
+      alt: ''
+      title: ''
+      width: 1280
+      height: 800

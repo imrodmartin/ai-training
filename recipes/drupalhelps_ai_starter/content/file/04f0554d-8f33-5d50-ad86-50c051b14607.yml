@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 04f0554d-8f33-5d50-ad86-50c051b14607
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: 'icon-wifi-hotspot.png'
+  uri:
+    -
+      value: 'public://icon-wifi-hotspot.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 5277
+  status:
+    -
+      value: true

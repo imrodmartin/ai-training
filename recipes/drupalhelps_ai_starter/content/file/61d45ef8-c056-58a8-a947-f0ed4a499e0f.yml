@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 61d45ef8-c056-58a8-a947-f0ed4a499e0f
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: 'logo-riverside-library.png'
+  uri:
+    -
+      value: 'public://logo-riverside-library.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 12473
+  status:
+    -
+      value: true

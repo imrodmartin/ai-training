@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 1fb8b5f8-52a8-57f7-9ee7-1836ff019d0b
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: 'infographic-summer-reading.png'
+  uri:
+    -
+      value: 'public://infographic-summer-reading.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 36282
+  status:
+    -
+      value: true

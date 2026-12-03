@@ -1,0 +1,23 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 60363805-6cf0-50fc-b97f-12ec4e14ecab
+  bundle: article
+  default_langcode: en
+default:
+  title:
+    -
+      value: 'Summer Reading Challenge opens June 7'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  promote:
+    -
+      value: true
+  body:
+    -
+      value: '<p>The Summer Reading Challenge returns on June 7, 2027 at all 4 Riverside Public Library branches. It''s free for readers ages 5 to 12 and runs until August 14.</p> <p>Sign up online or at any library desk. Every reader gets a reading log and a free book to keep. Log 20 hours of reading by August 14 to earn a prize pack and an invitation to the end-of-summer party at the Main Branch on August 21 at 2:00 p.m.</p> <h2>Weekly events</h2> <ul> <li>Storytime in the Park, Tuesdays at 10:30 a.m., Riverside Park bandstand</li> <li>Build It Wednesdays, LEGO challenges at the Eastside and Harbor branches, 3:00 p.m.</li> <li>Read to a Therapy Dog, Thursdays at 4:00 p.m., Northgate Branch</li> </ul> <p>Last summer 2,310 young readers signed up and logged 41,800 books. This year we''re aiming for 2,500.</p> <p>Teens and adults have their own challenges. Pick up a bingo card at any branch from June 7.</p>'
+      format: basic_html

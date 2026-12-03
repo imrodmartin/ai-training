@@ -1,0 +1,23 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1c66e84f-d121-5cec-a4de-0e3c8fe9673f
+  bundle: article
+  default_langcode: en
+default:
+  title:
+    -
+      value: 'Digital library: downloading books to your device'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  promote:
+    -
+      value: true
+  body:
+    -
+      value: '<p>The library''s digital collection lets you read and listen without visiting a branch. E-books, digital audiobooks, and digital magazines are all included with your card.</p> <p>Digital books download to your device, so you can read them offline once they''re downloaded. Audiobooks can be streamed or downloaded. Downloading over Wi-Fi saves your mobile data.</p> <p>Digital magazines work differently. There''s no waiting list, and issues are yours to keep for as long as you like.</p> <p>Don''t have a device? Borrow a tablet or a Wi-Fi hotspot from the Main Branch for 2 weeks. Tablets come loaded with the Riverside Reads app, and hotspots include unlimited data.</p> <p>New to digital reading? Book a free 30-minute session with a librarian. We''ll set up your device with you.</p>'
+      format: basic_html

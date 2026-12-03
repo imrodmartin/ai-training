@@ -1,0 +1,23 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8ecb1463-a217-5633-ad83-0167c83715ad
+  bundle: article
+  default_langcode: en
+default:
+  title:
+    -
+      value: 'Library Board approves 2027 budget'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  promote:
+    -
+      value: true
+  body:
+    -
+      value: '<p>The Riverside Public Library Board of Trustees approved a $4.2 million budget for 2027 at its meeting on October 21. That''s 3.4% more than the 2026 budget of $4.06 million.</p> <p>Staff costs are $2.6 million, or 62% of the budget. Books and media are $756,000 (18%). Buildings are $504,000 (12%), and technology is $336,000 (8%).</p> <p>Main changes from 2026:</p> <ul> <li>Sunday hours at the Harbor Branch, from 1:00 to 5:00 p.m., starting in March</li> <li>$60,000 more for e-books and audiobooks, where demand rose 27% in 2 years</li> <li>$45,000 to replace 60 public computers</li> <li>The first year of Eastside Branch renovation costs, paid from the capital fund, not the operating budget</li> </ul> <p>In-person visits reached 58,000 in 2026, up from 41,000 in 2024. Digital loans passed 112,000.</p> <p>The full budget document is available at any branch and on the library website.</p>'
+      format: basic_html

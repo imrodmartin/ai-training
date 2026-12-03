@@ -1,0 +1,25 @@
+_meta:
+  version: '1.0'
+  entity_type: media
+  uuid: d02baa9b-a4c7-5388-9ce7-cd5fd9ded0de
+  bundle: image
+  default_langcode: en
+  depends:
+    103ca9de-331f-54a4-8858-ce15d2000d27: file
+default:
+  name:
+    -
+      value: 'Map of library branches'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  field_media_image:
+    -
+      entity: 103ca9de-331f-54a4-8858-ce15d2000d27
+      alt: ''
+      title: ''
+      width: 1000
+      height: 650

@@ -1,0 +1,23 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: fce6a900-72e8-5249-a634-4a167c4d18c6
+  bundle: article
+  default_langcode: en
+default:
+  title:
+    -
+      value: 'Eastside Branch renovation: what to expect'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  promote:
+    -
+      value: true
+  body:
+    -
+      value: '<p>The Eastside Branch will close on April 5, 2027 for renovation and is expected to reopen in early 2028. The project costs $3.1 million and is paid for by the 2025 library bond.</p> <h2>What''s changing</h2> <ul> <li>A new entrance with a ramp and automatic doors</li> <li>All-gender restrooms and a family restroom</li> <li>A teen space and 4 study rooms</li> <li>Solar panels and new heating and cooling</li> </ul> <h2>While we''re closed</h2> <p>A temporary library opens on April 12 in the Eastside Community Center, 45 Mill Road. It''s open Monday to Saturday, 10:00 a.m. to 6:00 p.m., with holds pickup, returns, computers, and storytime on Wednesdays at 10:30 a.m.</p> <p>Holds set for pickup at Eastside will move to the temporary library automatically. The book drop at the Eastside Branch stays open until March 31.</p> <p>See plans and give feedback on furniture and colors at a public meeting on February 10 at 6:00 p.m. at the Eastside Community Center.</p>'
+      format: basic_html

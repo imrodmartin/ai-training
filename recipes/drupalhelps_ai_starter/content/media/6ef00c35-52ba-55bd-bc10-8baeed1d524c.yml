@@ -1,0 +1,25 @@
+_meta:
+  version: '1.0'
+  entity_type: media
+  uuid: 6ef00c35-52ba-55bd-bc10-8baeed1d524c
+  bundle: image
+  default_langcode: en
+  depends:
+    7925caf8-c5ff-5624-9bff-140afcc43850: file
+default:
+  name:
+    -
+      value: 'Reading room interior'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  field_media_image:
+    -
+      entity: 7925caf8-c5ff-5624-9bff-140afcc43850
+      alt: ''
+      title: ''
+      width: 1600
+      height: 1200

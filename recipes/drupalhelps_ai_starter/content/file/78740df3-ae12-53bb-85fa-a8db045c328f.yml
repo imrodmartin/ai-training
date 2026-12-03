@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 78740df3-ae12-53bb-85fa-a8db045c328f
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: 'screenshot-ebook-loans.png'
+  uri:
+    -
+      value: 'public://screenshot-ebook-loans.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 31955
+  status:
+    -
+      value: true

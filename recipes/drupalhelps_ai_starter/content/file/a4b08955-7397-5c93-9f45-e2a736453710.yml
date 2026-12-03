@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: a4b08955-7397-5c93-9f45-e2a736453710
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: 'screenshot-room-booking.png'
+  uri:
+    -
+      value: 'public://screenshot-room-booking.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 48948
+  status:
+    -
+      value: true

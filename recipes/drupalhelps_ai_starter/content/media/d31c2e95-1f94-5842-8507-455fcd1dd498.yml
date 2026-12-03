@@ -1,0 +1,25 @@
+_meta:
+  version: '1.0'
+  entity_type: media
+  uuid: d31c2e95-1f94-5842-8507-455fcd1dd498
+  bundle: image
+  default_langcode: en
+  depends:
+    78740df3-ae12-53bb-85fa-a8db045c328f: file
+default:
+  name:
+    -
+      value: 'Screenshot: digital loans'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  field_media_image:
+    -
+      entity: 78740df3-ae12-53bb-85fa-a8db045c328f
+      alt: ''
+      title: ''
+      width: 1280
+      height: 800

@@ -1,0 +1,25 @@
+_meta:
+  version: '1.0'
+  entity_type: media
+  uuid: 9b46843b-5605-5e10-8168-9c31857e39ff
+  bundle: image
+  default_langcode: en
+  depends:
+    1fb8b5f8-52a8-57f7-9ee7-1836ff019d0b: file
+default:
+  name:
+    -
+      value: 'Infographic: Summer Reading 2026'
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  field_media_image:
+    -
+      entity: 1fb8b5f8-52a8-57f7-9ee7-1836ff019d0b
+      alt: ''
+      title: ''
+      width: 1000
+      height: 600
