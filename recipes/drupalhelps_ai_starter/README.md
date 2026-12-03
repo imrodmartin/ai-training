@@ -61,19 +61,15 @@ To redraw the charts, logo, map, and screenshots, run `python3 tools/draw_images
 
 ## Get it to students
 
-Students need the recipe folder inside their Drupal Forge project, at `recipes/drupalhelps_ai_starter`. The simplest route is a public Git repository that holds only this folder, with `recipe.yml` at the top.
-
-Then the command for the class chat is:
+The recipe is published at <https://github.com/imrodmartin/ai-training>. Students run this from their project root, in Module 0 after `drush en`:
 
 ```bash
-git clone --depth 1 https://github.com/YOUR-ACCOUNT/drupalhelps_ai_starter.git recipes/drupalhelps_ai_starter && vendor/bin/drush recipe "$PWD/recipes/drupalhelps_ai_starter" && vendor/bin/drush cr
+git clone --depth 1 https://github.com/imrodmartin/ai-training.git ai-training && vendor/bin/drush recipe "$PWD/ai-training/recipes/drupalhelps_ai_starter" && vendor/bin/drush cr
 ```
 
-Run it from the project root. Keep `"$PWD/..."`: Drush reads a relative recipe path from the web root, not from where you are, so `recipes/drupalhelps_ai_starter` on its own fails with "is not a directory".
+Keep `"$PWD/..."`: Drush reads a relative recipe path from the web root, not from where you are, so a bare relative path fails with "is not a directory".
 
-Replace `YOUR-ACCOUNT` with the real account before class, and test the command on a fresh Drupal Forge site.
-
-The `tools/` and `images/` folders aren't needed on student sites. The build copies the images into `content/file/`.
+To change the content, edit it here, rebuild, and push to that repository. Students who clone after that get the new version.
 
 ## Tested
 
@@ -84,4 +80,4 @@ Tested on 3 December 2026 against a fresh Drupal CMS install (Drupal 11.4.14) in
 - `test_editor` with the Content editor role
 - both vocabularies
 
-It hasn't been tested on Drupal Forge's Drupal CMS template.
+The command above was also tested by cloning from GitHub onto a clean Drupal CMS site. It hasn't been tested on Drupal Forge's Drupal CMS template.
