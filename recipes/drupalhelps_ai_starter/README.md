@@ -80,4 +80,4 @@ Tested on 3 December 2026 against a fresh Drupal CMS install (Drupal 11.4.14) in
 - `test_editor` with the Content editor role
 - both vocabularies
 
-The command above was also tested by cloning from GitHub onto a clean Drupal CMS site. It hasn't been tested on Drupal Forge's Drupal CMS template.
+The command above was also tested by cloning from GitHub onto a clean Drupal CMS site. It also applies cleanly from GitHub on a standard-profile Drupal 11 install, which is what the course uses. It hasn't been tested on Drupal Forge itself yet.
